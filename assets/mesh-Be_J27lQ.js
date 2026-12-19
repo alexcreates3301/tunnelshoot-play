@@ -1,0 +1,1 @@
+import{w as e}from"./sceneLoader-CLXsWNEb.js";e();

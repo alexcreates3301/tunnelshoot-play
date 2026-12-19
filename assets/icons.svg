@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 128" width="640" height="128" stroke-linejoin="round" stroke-linecap="round">
+<defs><clipPath id="lower"><rect x="0" y="72" width="128" height="56"/></clipPath></defs>
+<g id="icon-damage" transform="translate(0,0)">
+<polygon points="64.0,14.0 73.9,33.6 93.4,23.5 89.9,45.2 111.6,48.5 96.0,64.0 111.6,79.5 89.9,82.8 93.4,104.5 73.9,94.4 64.0,114.0 54.1,94.4 34.6,104.5 38.1,82.8 16.4,79.5 32.0,64.0 16.4,48.5 38.1,45.2 34.6,23.5 54.1,33.6" fill="#2E8B7A" stroke="#1A1410" stroke-width="5"/>
+<polygon points="64.0,14.0 73.9,33.6 93.4,23.5 89.9,45.2 111.6,48.5 96.0,64.0 111.6,79.5 89.9,82.8 93.4,104.5 73.9,94.4 64.0,114.0 54.1,94.4 34.6,104.5 38.1,82.8 16.4,79.5 32.0,64.0 16.4,48.5 38.1,45.2 34.6,23.5 54.1,33.6" fill="#1F5E53" clip-path="url(#lower)"/>
+<polygon points="64,34 86,60 74,60 74,90 54,90 54,60 42,60" fill="#F2E6C9" stroke="#1A1410" stroke-width="5"/>
+</g>
+<g id="icon-fire-rate" transform="translate(128,0)">
+<path d="M14,36 H26 M14,64 H26 M14,92 H26" fill="none" stroke="#1A1410" stroke-width="5"/>
+<path d="M34,26 H76 Q106,26 112,36 Q106,46 76,46 H34 Z" fill="#2A7FB0" stroke="#1A1410" stroke-width="5"/>
+<path d="M34,26 H52 V46 H34 Z" fill="#C9B68E" stroke="#1A1410" stroke-width="5"/>
+<path d="M52,38 H76 Q100,38 110,38 Q106,46 76,46 H52 Z" fill="#1B5276"/>
+<path d="M34,54 H76 Q106,54 112,64 Q106,74 76,74 H34 Z" fill="#2A7FB0" stroke="#1A1410" stroke-width="5"/>
+<path d="M34,54 H52 V74 H34 Z" fill="#C9B68E" stroke="#1A1410" stroke-width="5"/>
+<path d="M52,66 H76 Q100,66 110,66 Q106,74 76,74 H52 Z" fill="#1B5276"/>
+<path d="M34,82 H76 Q106,82 112,92 Q106,102 76,102 H34 Z" fill="#2A7FB0" stroke="#1A1410" stroke-width="5"/>
+<path d="M34,82 H52 V102 H34 Z" fill="#C9B68E" stroke="#1A1410" stroke-width="5"/>
+<path d="M52,94 H76 Q100,94 110,94 Q106,102 76,102 H52 Z" fill="#1B5276"/>
+</g>
+<g id="icon-rifle" transform="translate(256,0)">
+<g stroke="#1A1410" stroke-width="5">
+<polygon points="8,50 38,56 38,80 12,88" fill="#5A4535"/>
+<polygon points="46,76 62,76 58,104 42,104" fill="#1A1410"/>
+<rect x="34" y="52" width="48" height="26" rx="6" fill="#1A1410"/>
+<rect x="40" y="58" width="34" height="6" rx="2" fill="#2E8B7A" stroke="none"/>
+<rect x="80" y="60" width="42" height="9" rx="3" fill="#1A1410"/>
+</g>
+</g>
+<g id="icon-minigun" transform="translate(384,0)">
+<g stroke="#1A1410" stroke-width="5">
+<circle cx="34" cy="98" r="17" fill="#C9B68E"/>
+<circle cx="34" cy="98" r="4" fill="#1A1410"/>
+<rect x="8" y="34" width="26" height="34" rx="6" fill="#5A4535"/>
+<rect x="14" y="44" width="38" height="36" rx="8" fill="#5A4535"/>
+<rect x="20" y="52" width="26" height="7" rx="2" fill="#2E8B7A" stroke="none"/>
+<rect x="52" y="46" width="30" height="32" rx="4" fill="#5A4535"/>
+<rect x="80" y="42" width="38" height="40" rx="6" fill="#1A1410"/>
+<path d="M82,54 H116 M82,70 H116" fill="none" stroke="#F2E6C9" stroke-width="3"/>
+</g>
+</g>
+<g id="icon-bazooka" transform="translate(512,0)">
+<g stroke="#1A1410" stroke-width="5" transform="rotate(-12 64 64)">
+<polygon points="50,78 64,78 60,100 46,100" fill="#1A1410"/>
+<polygon points="104,54 118,64 104,74" fill="#2E8B7A"/>
+<rect x="18" y="50" width="86" height="28" rx="6" fill="#5A4535"/>
+<rect x="42" y="52" width="12" height="24" fill="#2E8B7A" stroke="none"/>
+<polygon points="4,40 22,48 22,80 4,88" fill="#1A1410"/>
+<rect x="96" y="46" width="12" height="36" rx="4" fill="#1A1410"/>
+</g>
+</g>
+</svg>

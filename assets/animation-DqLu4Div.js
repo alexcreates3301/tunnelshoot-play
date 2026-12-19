@@ -1,0 +1,1 @@
+import{a as e}from"./animation.pure-DVt-ZmYW.js";e();
